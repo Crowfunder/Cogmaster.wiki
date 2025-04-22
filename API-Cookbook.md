@@ -34,7 +34,7 @@ Resolves and reverse-searches names from i18n properties (basically, variables f
 - `value` - Reverse search for property value, i.e "Brandish"
 
 **Response:**
-- `List<String> [200]` - List of property names matching the value, i.e `["m.brandish", "m.sword_base"]` 
+- `Stream<StringResult> [200]` - List of property names matching the value, i.e `[{"value":"m.brandish"}, {"value" : "m.sword_base"}]` 
 - `null [404]` - No properties matching the value.
 
 ***
@@ -43,7 +43,7 @@ Resolves and reverse-searches names from i18n properties (basically, variables f
 - `key` - Resolve property name, i.e "m.brandish"
 
 **Response:**
-- `String [200]` - Property value, i.e "Brandish" 
+- `String [200]` - Property value, i.e `{"value":"Oni Helm"}`
 - `null [404]` - No such property
 ***
 
